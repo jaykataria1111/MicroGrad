@@ -1,2 +1,2 @@
 # MicroGrad
-Inspired by Karpathy's micrograd, for learnign purposes
+Inspired by Karpathy's micrograd, for learning purposes
